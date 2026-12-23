@@ -2,15 +2,15 @@
 
 Full-stack developer. Final-year B.Tech IT at OUTR, Bhubaneswar, graduating 2027.
 
-I build web apps end to end: TypeScript on both sides, Node and Postgres behind it, Docker when it has to run somewhere. Currently a full-stack developer intern at [Orbits Plus](https://github.com/orbits-plus-limited), before that a frontend intern at [GoMind AI](https://github.com/gomindai).
+I build web apps end to end: TypeScript on both sides, Node and Postgres behind it, Docker when it has to run somewhere. Previously a full-stack developer intern at [Orbits Plus](https://github.com/orbits-plus-limited) and a frontend intern at [GoMind AI](https://github.com/gomindai).
 
 **Working with:** TypeScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, Redis, Docker, REST APIs
 
 ## Live products
 
-**[NawaNapam](https://www.nawanapam.com/)** - anonymous video chat that puts you in front of a stranger in one click, with streaks, XP tiers and shareable milestone badges. Live, in TypeScript.
+**[NawaNapam](https://www.nawanapam.com/)** - anonymous video chat that puts you in front of a stranger in one click, with streaks, XP tiers and shareable milestone badges. TypeScript.
 
-**[AIVA](https://aivainteriordesign.com/)** - AI interior design platform: photograph a room and get an editable floor plan and AI-generated furniture layouts, then present them to a client. Live, a TypeScript monorepo with Prisma and a separate backend.
+**[AIVA](https://aivainteriordesign.com/)** - AI interior design platform: photograph a room and get an editable floor plan and AI-generated furniture layouts, then present them to a client. A TypeScript monorepo with Prisma and a separate backend.
 
 ## What I've built
 
@@ -28,4 +28,4 @@ I build web apps end to end: TypeScript on both sides, Node and Postgres behind 
 
 ## Elsewhere
 
-[rudrax.me](https://www.rudrax.me/) · [rudrapanda8206@gmail.com](mailto:rudrapanda8206@gmail.com)
+[github.com/pandarudra](https://github.com/pandarudra) · [rudrapanda8206@gmail.com](mailto:rudrapanda8206@gmail.com)
