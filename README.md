@@ -6,6 +6,12 @@ I build web apps end to end: TypeScript on both sides, Node and Postgres behind 
 
 **Working with:** TypeScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, Redis, Docker, REST APIs
 
+## Live products
+
+**[NawaNapam](https://www.nawanapam.com/)** - anonymous video chat that puts you in front of a stranger in one click, with streaks, XP tiers and shareable milestone badges. Live, in TypeScript.
+
+**[AIVA](https://aivainteriordesign.com/)** - AI interior design platform: photograph a room and get an editable floor plan and AI-generated furniture layouts, then present them to a client. Live, a TypeScript monorepo with Prisma and a separate backend.
+
 ## What I've built
 
 **[ChitChat](https://github.com/pandarudra/chitchat)** - real-time chat with WebRTC video calls, typing and presence over Socket.IO, and media sharing. React, Express, MongoDB, Redis. The hard parts of realtime in one app: sockets, calls, delivery state and file handling.
